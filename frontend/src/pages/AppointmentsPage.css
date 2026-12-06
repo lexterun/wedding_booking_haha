@@ -1,0 +1,7 @@
+.appointment-actions{display:flex;align-items:center;gap:7px;flex:none}
+.appointment-actions>.button{min-height:32px;padding:0 10px;font-size:9px}
+.appointment-actions .appointment-reject{border-color:#ead3d0;color:#9a5d5a}
+.appointment-actions .appointment-reject:hover{border-color:#d6aaa6;background:#fbf0ef}
+.status-approved{border-color:#d3e0d4;background:#eef4ed;color:#57725e}
+.status-rejected{border-color:#eadbd5;background:#f8efea;color:#916d63}
+@media(max-width:620px){.appointment-actions{flex-wrap:wrap;justify-content:flex-end}.appointment-actions>.button{padding:0 8px}.appointment-record-card{align-items:flex-start}}

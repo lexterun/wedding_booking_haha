@@ -1,0 +1,26 @@
+{
+  "name": "wedding-command-center",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode admin --host localhost --port 5173 --strictPort",
+    "dev:admin": "vite --mode admin --host localhost --port 5173 --strictPort",
+    "dev:customer": "vite --mode customer --host localhost --port 5174 --strictPort",
+    "build": "vite build --mode admin",
+    "build:customer": "vite build --mode customer",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.1",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "^7.18.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest"
+  }
+}
