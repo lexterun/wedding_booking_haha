@@ -336,7 +336,7 @@ using (
   exists (
     select 1 from public.bookings
     where bookings.id = payments.booking_id
-      and (+
+      and (
         bookings.customer_id = auth.uid()
         or exists (
           select 1 from public.vendors
@@ -345,7 +345,7 @@ using (
         )
         or public.is_admin()
       )
-  ) qwasz
+  )
 );
 
 create policy "reviews are publicly readable"
@@ -416,7 +416,7 @@ with check (
   bucket_id = 'vendor-images'
   and exists (
     select 1
-    from public.vendorscd
+    from public.vendors
     where vendors.profile_id = auth.uid()
       and vendors.id::text = (storage.foldername(name))[1]
   )
